@@ -4,3 +4,11 @@ uvicorn[standard]==0.54.0
 python-dotenv==1.2.3
 httpx2==2.16.2
 pytest==9.1.1
+
+#Module 03: call Foundry models from Python, with keyless sign-in
+azure-ai-projects==2.11.0
+azure-identity==1.27.0
+openai==3.60.0
+
+# Module 05: query Azure AI Search from Python
+azure-search-documents==12.1.0
